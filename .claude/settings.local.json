@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\Muha Askar\\\\Documents\\\\findandmeet3\" -Directory | Select-Object -Property Name | ForEach-Object { $_.Name })",
+      "Bash(dir \"C:\\\\Users\\\\Muha Askar\\\\Documents\\\\findandmeet3\")"
+    ]
+  }
+}
